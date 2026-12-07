@@ -1,24 +1,13 @@
 RAPPORT DROITS D'AUTEUR v1
-Derniere execution : 2026-12-07 02:05 UTC
+Derniere execution : 2026-12-07 02:08 UTC
 Bandeau (c) 2026 Yann Merdy : usage educatif libre, commercialisation du code
 et du contenu interdite, textes de loi (CPI). Insertion automatique idempotente.
 
-Fichiers modifies cette execution : 12
-  + EUCLIDE_ETENDU.html
-  + MATH_EXPERTES_MACP.html
-  + MATH_EXPERTES_MACP_CORRECTION.html
-  + PGCD_PPCM_EXERCICES.html
-  + SEANCE_1.html
-  + SEANCE_2.html
-  + SEANCE_3.html
-  + SEANCE_4.html
-  + SEANCE_4_V2.html
-  + SEANCE_5_V2.html
-  + SEANCE_6_V2.html
-  + index.html
+Fichiers modifies cette execution : 0
 
-Fichiers deja traites (marqueur present, rien a faire) : 0
+Fichiers deja traites (marqueur present, rien a faire) : 12
 
-Fichiers deja equipes d'un element droits d'auteur (a completer manuellement) : 0
+Fichiers deja equipes d'un element droits d'auteur, completes par le
+bandeau complet (element d'origine conserve) : 0
 
 Erreurs : 0
